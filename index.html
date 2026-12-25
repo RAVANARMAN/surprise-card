@@ -45,7 +45,7 @@ h2{font-size:24px;margin:10px 0;line-height:1.4}
 /* ---------- ১. খাম থেকে ছবি ---------- */
 .anim-envelope{--capdelay:2.2s}
 .anim-envelope .polaroid{animation:envPhoto 2.3s cubic-bezier(.3,.7,.3,1) both}
-@keyframes envPhoto{0%{opacity:0;transform:translateY(46%) scale(.55) rotate(0)}18%{opacity:1}55%{transform:translateY(-4%) scale(.92) rotate(-4deg)}78%{transform:translateY(1%) scale(1.02) rotate(-1deg)}100%{opacity:1;transform:rotate(-2deg)}}
+@keyframes envPhoto{0%{opacity:0;transform:translateY(46%) scale(.55) rotate(0)}18%{opacity:1}55%{transform:translateY(-8%) scale(.95) rotate(-6deg)}74%{transform:translateY(2%) scale(1.07) rotate(1deg)}88%{transform:translateY(-1%) scale(1.01) rotate(-3deg)}100%{opacity:1;transform:rotate(-2deg)}}
 .envelope{position:absolute;z-index:3;left:50%;bottom:-6px;width:300px;max-width:86%;height:150px;transform:translateX(-50%);animation:envOut .7s ease 1.55s both;pointer-events:none}
 @keyframes envOut{to{opacity:0;transform:translate(-50%,70px) rotate(-4deg)}}
 .env-body{position:absolute;inset:34px 0 0;background:linear-gradient(160deg,#ff8fab,#ff5d8f);border-radius:0 0 12px 12px;box-shadow:0 12px 26px rgba(0,0,0,.4)}
@@ -60,7 +60,7 @@ h2{font-size:24px;margin:10px 0;line-height:1.4}
 /* ---------- ২. পাখি ঠোঁটে করে ---------- */
 .anim-bird{--capdelay:2.7s}
 .carrier{animation:birdCarry 2.6s cubic-bezier(.35,.65,.35,1) both;will-change:transform}
-@keyframes birdCarry{0%{transform:translate(-78vw,-26vh) rotate(-9deg)}38%{transform:translate(-16vw,-9vh) rotate(5deg)}62%{transform:translate(4vw,-4vh) rotate(-4deg)}82%{transform:translate(0,1.5vh) rotate(2deg)}100%{transform:none}}
+@keyframes birdCarry{0%{transform:translate(-85vw,-34vh) rotate(-13deg)}30%{transform:translate(-30vw,-6vh) rotate(8deg)}52%{transform:translate(10vw,-14vh) rotate(-7deg)}72%{transform:translate(-3vw,-3vh) rotate(4deg)}88%{transform:translate(0,2vh) rotate(-2deg)}100%{transform:none}}
 .anim-bird .polaroid{animation:hangSwing 2.6s ease-in-out both;transform-origin:50% -60px}
 @keyframes hangSwing{0%{transform:rotate(9deg)}30%{transform:rotate(-8deg)}55%{transform:rotate(5deg)}78%{transform:rotate(-2.5deg)}100%{transform:rotate(2deg)}}
 .bird{position:absolute;z-index:4;left:50%;top:-64px;width:104px;margin-left:-30px;animation:birdLeave 1.1s ease-in 2.55s both;pointer-events:none}
@@ -76,14 +76,14 @@ h2{font-size:24px;margin:10px 0;line-height:1.4}
 /* ---------- ৩. বাতাসে উড়ে ---------- */
 .anim-wind{--capdelay:2.3s}
 .anim-wind .polaroid{animation:windFly 2.4s cubic-bezier(.25,.7,.35,1) both}
-@keyframes windFly{0%{opacity:0;transform:translate(72vw,-30vh) rotate(46deg) scale(.8)}26%{opacity:1;transform:translate(24vw,-14vh) rotate(-24deg)}48%{transform:translate(-9vw,-5vh) rotate(15deg)}68%{transform:translate(4vw,1vh) rotate(-8deg)}86%{transform:translate(-1vw,0) rotate(3deg)}100%{opacity:1;transform:rotate(-2deg)}}
+@keyframes windFly{0%{opacity:0;transform:translate(80vw,-38vh) rotate(68deg) scale(.75)}24%{opacity:1;transform:translate(28vw,-18vh) rotate(-34deg)}46%{transform:translate(-14vw,-7vh) rotate(22deg)}66%{transform:translate(6vw,2vh) rotate(-12deg)}86%{transform:translate(-1vw,0) rotate(3deg)}100%{opacity:1;transform:rotate(-2deg)}}
 .leaf{position:absolute;z-index:3;font-size:22px;pointer-events:none;animation:leafSwirl 2.4s ease-out both}
 @keyframes leafSwirl{0%{opacity:0;transform:translate(46vw,-24vh) rotate(0)}25%{opacity:1}100%{opacity:0;transform:translate(var(--lx,-30vw),16vh) rotate(520deg)}}
 
 /* ---------- ৪. উপহার বাক্স থেকে ---------- */
 .anim-gift{--capdelay:2.3s}
 .anim-gift .polaroid{animation:giftPhoto 2.3s cubic-bezier(.3,.8,.35,1) both;transform-origin:50% 100%}
-@keyframes giftPhoto{0%,22%{opacity:0;transform:translateY(38%) scale(.35) rotate(0)}52%{opacity:1;transform:translateY(-5%) scale(1.04) rotate(3deg)}74%{transform:translateY(1%) scale(.98) rotate(1deg)}100%{opacity:1;transform:rotate(2deg)}}
+@keyframes giftPhoto{0%,22%{opacity:0;transform:translateY(38%) scale(.35) rotate(0)}50%{opacity:1;transform:translateY(-11%) scale(1.09) rotate(5deg)}70%{transform:translateY(2.5%) scale(.96) rotate(-1deg)}86%{transform:translateY(-1.5%) scale(1.03) rotate(3deg)}100%{opacity:1;transform:rotate(2deg)}}
 .giftbox{position:absolute;z-index:3;left:50%;bottom:-8px;width:190px;height:120px;transform:translateX(-50%);animation:giftOut .6s ease 1.7s both;pointer-events:none}
 @keyframes giftOut{to{opacity:0;transform:translate(-50%,60px)}}
 .gift-body{position:absolute;left:8px;right:8px;bottom:0;height:82px;background:linear-gradient(160deg,#7b2d8b,#5b1e6e);border-radius:8px;box-shadow:0 12px 26px rgba(0,0,0,.4)}
@@ -96,7 +96,7 @@ h2{font-size:24px;margin:10px 0;line-height:1.4}
 /* ---------- ৫. পাতার মতো দুলে নামা ---------- */
 .anim-leaf{--capdelay:2.6s}
 .anim-leaf .polaroid{animation:leafFall 2.7s ease-in-out both}
-@keyframes leafFall{0%{opacity:0;transform:translate(14vw,-52vh) rotate(18deg)}22%{opacity:1;transform:translate(-13vw,-36vh) rotate(-13deg)}44%{transform:translate(10vw,-22vh) rotate(10deg)}64%{transform:translate(-7vw,-11vh) rotate(-7deg)}82%{transform:translate(3vw,-3vh) rotate(3deg)}100%{opacity:1;transform:rotate(-2deg)}}
+@keyframes leafFall{0%{opacity:0;transform:translate(14vw,-52vh) rotate(18deg)}22%{opacity:1;transform:translate(-18vw,-36vh) rotate(-20deg)}44%{transform:translate(15vw,-22vh) rotate(16deg)}64%{transform:translate(-10vw,-11vh) rotate(-11deg)}82%{transform:translate(3vw,-3vh) rotate(3deg)}100%{opacity:1;transform:rotate(-2deg)}}
 
 /* ---------- ৬. চাঁদের আলোয় ---------- */
 .anim-moon{--capdelay:2.1s}
@@ -108,14 +108,14 @@ h2{font-size:24px;margin:10px 0;line-height:1.4}
 /* ---------- ৭. হৃদয় বিস্ফোরণ থেকে ফোটা ---------- */
 .anim-hearts{--capdelay:1.9s}
 .anim-hearts .polaroid{animation:heartBloom 1.9s cubic-bezier(.25,1.35,.4,1) both}
-@keyframes heartBloom{0%{opacity:0;transform:scale(.12) rotate(-16deg)}55%{opacity:1;transform:scale(1.06) rotate(3deg)}78%{transform:scale(.97) rotate(-3deg)}100%{opacity:1;transform:rotate(-2deg)}}
+@keyframes heartBloom{0%{opacity:0;transform:scale(.12) rotate(-16deg)}52%{opacity:1;transform:scale(1.13) rotate(5deg)}74%{transform:scale(.94) rotate(-5deg)}88%{transform:scale(1.03) rotate(-1deg)}100%{opacity:1;transform:rotate(-2deg)}}
 .burst{position:absolute;z-index:3;left:50%;top:42%;font-size:24px;pointer-events:none;animation:burstOut 1.5s ease-out .25s both}
 @keyframes burstOut{0%{opacity:0;transform:translate(-50%,-50%) scale(.4)}18%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--bx)),calc(-50% + var(--by))) scale(1.25) rotate(var(--br,30deg))}}
 
 /* ---------- ৮. বেলুনে ঝুলে নামা ---------- */
 .anim-balloon{--capdelay:2.8s}
 .anim-balloon .carrier{animation:balloonDown 2.7s ease-in-out both}
-@keyframes balloonDown{0%{transform:translate(7vw,-58vh) rotate(4deg)}30%{transform:translate(-5vw,-38vh) rotate(-3.5deg)}55%{transform:translate(3.5vw,-20vh) rotate(2.5deg)}78%{transform:translate(-1.5vw,-6vh) rotate(-1.2deg)}100%{transform:none}}
+@keyframes balloonDown{0%{transform:translate(11vw,-62vh) rotate(7deg)}30%{transform:translate(-8vw,-40vh) rotate(-6deg)}55%{transform:translate(5.5vw,-20vh) rotate(4deg)}78%{transform:translate(-1.5vw,-6vh) rotate(-1.2deg)}100%{transform:none}}
 .anim-balloon .polaroid{animation:hangSwing2 2.7s ease-in-out both;transform-origin:50% -90px}
 @keyframes hangSwing2{0%{transform:rotate(-6deg)}35%{transform:rotate(5deg)}62%{transform:rotate(-3deg)}85%{transform:rotate(1.5deg)}100%{transform:rotate(2deg)}}
 .balloons{position:absolute;z-index:3;left:50%;top:-118px;width:190px;height:118px;margin-left:-95px;animation:balloonAway 1.2s ease-in 2.7s both;pointer-events:none}
@@ -132,24 +132,38 @@ h2{font-size:24px;margin:10px 0;line-height:1.4}
 /* ---------- ৯. তারা থেকে জুম (বিয়ের ছবি) ---------- */
 .anim-star{--capdelay:2.1s}
 .anim-star .polaroid{animation:starZoom 2.1s cubic-bezier(.25,.9,.35,1) both}
-@keyframes starZoom{0%{opacity:0;transform:scale(.08) rotate(24deg)}45%{opacity:1;transform:scale(1.07) rotate(-4deg)}70%{transform:scale(.97) rotate(-1deg)}100%{opacity:1;transform:rotate(-2deg)}}
+@keyframes starZoom{0%{opacity:0;transform:scale(.08) rotate(24deg)}42%{opacity:1;transform:scale(1.15) rotate(-6deg)}66%{transform:scale(.94) rotate(1deg)}84%{transform:scale(1.04) rotate(-3deg)}100%{opacity:1;transform:rotate(-2deg)}}
 .spark{position:absolute;z-index:3;left:50%;top:42%;color:#ffd76e;font-size:22px;pointer-events:none;animation:burstOut 1.7s ease-out .35s both;text-shadow:0 0 12px #ffd76e}
 
 /* ---------- ১০. পানির ঢেউয়ে ভেসে ওঠা ---------- */
 .anim-ripple{--capdelay:2.2s}
 .anim-ripple .polaroid{animation:rippleRise 2.3s ease-in-out both}
-@keyframes rippleRise{0%{opacity:0;transform:translateY(17vh) rotate(-3deg) scale(.96)}38%{opacity:1;transform:translateY(-1.6vh) rotate(2.6deg)}60%{transform:translateY(1vh) rotate(1.2deg)}80%{transform:translateY(-.5vh) rotate(2.2deg)}100%{opacity:1;transform:rotate(2deg)}}
+@keyframes rippleRise{0%{opacity:0;transform:translateY(17vh) rotate(-3deg) scale(.96)}36%{opacity:1;transform:translateY(-3vh) rotate(4deg)}56%{transform:translateY(1.8vh) rotate(.5deg)}72%{transform:translateY(-1.2vh) rotate(3deg)}80%{transform:translateY(-.5vh) rotate(2.2deg)}100%{opacity:1;transform:rotate(2deg)}}
 .ripple{position:absolute;z-index:1;left:50%;bottom:6%;width:120px;height:34px;margin-left:-60px;border:2.5px solid rgba(126,224,255,.75);border-radius:50%;animation:rippleGrow 1.9s ease-out both;pointer-events:none}
 @keyframes rippleGrow{0%{opacity:.9;transform:scale(.35)}100%{opacity:0;transform:scale(3.1)}}
 
+
+/* ---------- সাউন্ড বাটন, ঝিলিক, ভাসা ---------- */
+#muteBtn{position:fixed;top:14px;right:14px;z-index:10;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(30,14,54,.55);color:#fff;font-size:21px;cursor:pointer;backdrop-filter:blur(4px);box-shadow:0 4px 14px rgba(0,0,0,.35)}
+#muteBtn:active{transform:scale(.92)}
+.stage{animation:stageFloat 4.2s ease-in-out 3.1s infinite alternate}
+@keyframes stageFloat{from{transform:translateY(0) rotate(-.35deg)}to{transform:translateY(-7px) rotate(.35deg)}}
+.twinkle{position:absolute;z-index:3;color:#ffe9a8;pointer-events:none;text-shadow:0 0 10px #ffd76e;opacity:0;animation:twinklePop 1.6s ease-out both}
+@keyframes twinklePop{0%{opacity:0;transform:scale(.2) rotate(0)}35%{opacity:1;transform:scale(1.35) rotate(50deg)}100%{opacity:0;transform:scale(.5) translateY(-26px) rotate(110deg)}}
+.caption span{display:inline-block;opacity:0;animation:wordIn .45s cubic-bezier(.25,1.4,.4,1) forwards}
+@keyframes wordIn{from{opacity:0;transform:translateY(12px) scale(.85)}to{opacity:1;transform:none}}
+.btn{animation:btnPulse 2.2s ease-in-out infinite}
+@keyframes btnPulse{0%,100%{box-shadow:0 6px 22px rgba(255,93,143,.55)}50%{box-shadow:0 6px 34px rgba(255,93,143,.95)}}
 @media (prefers-reduced-motion:reduce){
- .polaroid,.carrier,.caption,.envelope,.bird,.giftbox,.balloons{animation-duration:.01s!important;animation-delay:0s!important}
+ .polaroid,.carrier,.caption,.envelope,.bird,.giftbox,.balloons,.stage,.twinkle,.caption span,.btn{animation-duration:.01s!important;animation-delay:0s!important}
+ .caption span{opacity:1}
  .caption{opacity:1}
 }
 </style>
 </head>
 <body>
 <div id="stars"></div>
+<button id="muteBtn" aria-label="সাউন্ড চালু/বন্ধ">🔊</button>
 <main id="main"></main>
 <script>
 const scenes=[
@@ -186,19 +200,22 @@ const birdSVG=`<svg class="bird" viewBox="0 0 120 84" aria-hidden="true">
 </svg>`;
 function props(anim){
  if(anim==='envelope')return `<div class="envelope"><div class="env-flap"></div><div class="env-body"></div><div class="env-seal">💌</div></div>`;
- if(anim==='wind')return ['🍃','🌸','🍃','✨','🌸'].map((e,k)=>`<span class="leaf" style="left:${18+k*15}%;top:${6+(k%3)*9}%;--lx:${-18-k*7}vw;animation-delay:${k*.14}s">${e}</span>`).join('');
+ if(anim==='wind')return ['🍃','🌸','🍃','✨','🌸','🍂','✨','🌸'].map((e,k)=>`<span class="leaf" style="left:${18+k*15}%;top:${6+(k%3)*9}%;--lx:${-18-k*7}vw;animation-delay:${k*.14}s">${e}</span>`).join('');
  if(anim==='gift')return `<div class="giftbox"><div class="gift-lid"></div><div class="gift-body"></div></div>`;
  if(anim==='moon')return `<div class="moonglow"></div>`;
- if(anim==='hearts')return Array.from({length:12},(_,k)=>{const a=k/12*Math.PI*2;return `<span class="burst" style="--bx:${Math.round(Math.cos(a)*150)}px;--by:${Math.round(Math.sin(a)*150)}px;--br:${k*37}deg;animation-delay:${.2+(k%4)*.07}s">${k%3?'💗':'❤️'}</span>`}).join('');
- if(anim==='star')return Array.from({length:14},(_,k)=>{const a=k/14*Math.PI*2;return `<span class="spark" style="--bx:${Math.round(Math.cos(a)*165)}px;--by:${Math.round(Math.sin(a)*165)}px;--br:${k*51}deg;animation-delay:${.3+(k%5)*.08}s">✦</span>`}).join('');
+ if(anim==='hearts')return Array.from({length:18},(_,k)=>{const a=k/12*Math.PI*2;return `<span class="burst" style="--bx:${Math.round(Math.cos(a)*150)}px;--by:${Math.round(Math.sin(a)*150)}px;--br:${k*37}deg;animation-delay:${.2+(k%4)*.07}s">${k%3?'💗':'❤️'}</span>`}).join('');
+ if(anim==='star')return Array.from({length:20},(_,k)=>{const a=k/14*Math.PI*2;return `<span class="spark" style="--bx:${Math.round(Math.cos(a)*165)}px;--by:${Math.round(Math.sin(a)*165)}px;--br:${k*51}deg;animation-delay:${.3+(k%5)*.08}s">✦</span>`}).join('');
  if(anim==='ripple')return [0,.45,.9].map(d=>`<div class="ripple" style="animation-delay:${d}s"></div>`).join('');
  return '';
 }
+const capDelay={envelope:2.2,bird:2.7,wind:2.3,gift:2.3,leaf:2.6,moon:2.1,hearts:1.9,balloon:2.8,star:2.1,ripple:2.2};
+function capSpans(cap,anim){const base=capDelay[anim]||2;return cap.split(' ').map((w,k)=>`<span style="animation-delay:${(base+k*.09).toFixed(2)}s">${w}</span>`).join(' ')}
+function twinkles(){return Array.from({length:10},(_,k)=>`<span class="twinkle" style="left:${4+Math.random()*90}%;top:${2+Math.random()*70}%;font-size:${13+Math.random()*15}px;animation-delay:${(.5+Math.random()*1.9).toFixed(2)}s">${k%3?'✦':'💛'}</span>`).join('')}
 function photoHTML(s){
- const card=`<div class="polaroid"><img src="${s.img}" alt=""><div class="caption">${s.cap}</div></div>`;
- if(s.anim==='bird')return `<div class="stage anim-bird"><div class="carrier">${birdSVG}<div class="strings"></div>${card}</div></div>`;
- if(s.anim==='balloon')return `<div class="stage anim-balloon"><div class="carrier"><div class="balloons"><div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div><div class="bstrings"><i></i></div></div>${card}</div></div>`;
- return `<div class="stage anim-${s.anim}">${props(s.anim)}${card}</div>`;
+ const card=`<div class="polaroid"><img src="${s.img}" alt=""><div class="caption">${capSpans(s.cap,s.anim)}</div></div>`;
+ if(s.anim==='bird')return `<div class="stage anim-bird">${twinkles()}<div class="carrier">${birdSVG}<div class="strings"></div>${card}</div></div>`;
+ if(s.anim==='balloon')return `<div class="stage anim-balloon">${twinkles()}<div class="carrier"><div class="balloons"><div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div><div class="bstrings"><i></i></div></div>${card}</div></div>`;
+ return `<div class="stage anim-${s.anim}">${props(s.anim)}${twinkles()}${card}</div>`;
 }
 function html(s){
  if(s.type==='intro')return `<div class="moon"></div><span class="date">১০ জানুয়ারি</span><h1>প্রিয়,<br>তোমার জন্য একটা<br>ছোট্ট সারপ্রাইজ ✨</h1><p class="sub">আজকের দিনটা শুধু তোমার।<br>ধীরে ধীরে খুলে দেখো…</p>`;
@@ -213,12 +230,86 @@ function html(s){
  return `<div class="bigheart">❤️</div><h1>ভালোবাসি তোমাকে,<br>আজ, কাল, আজীবন।</h1><p class="sub">শুভ জন্মদিন 🎉<br>— আরমান</p>`;
 }
 const btnText={intro:'খুলে দেখো 🎁',photo:'পরেরটা →',letter:'আরো আছে →',cake:'শেষটা দেখো →',end:'আবার দেখো ↺'};
+
+/* ---------- সাউন্ড: Web Audio দিয়ে বানানো মিউজিক + ইফেক্ট ---------- */
+let AC=null,master=null,musicGain=null,sfxGain=null,muted=false,barIdx=0,musicOn=false;
+const CHORDS=[[130.81,261.63,329.63,392,493.88],[110,220,261.63,329.63,392],[87.31,174.61,220,261.63,329.63],[98,196,246.94,293.66,392]];
+const MELODY=[[659.25,587.33],[523.25,659.25],[587.33,523.25],[493.88,587.33]];
+function ensureAudio(){
+ if(AC){AC.resume();return}
+ try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){return}
+ const comp=AC.createDynamicsCompressor();comp.connect(AC.destination);
+ master=AC.createGain();master.gain.value=muted?0:1;master.connect(comp);
+ musicGain=AC.createGain();musicGain.gain.value=.34;musicGain.connect(master);
+ sfxGain=AC.createGain();sfxGain.gain.value=.55;sfxGain.connect(master);
+ startMusic();
+}
+function tone(f,t,dur,vol,type,dest,slideTo){
+ if(!AC)return;const o=AC.createOscillator(),g=AC.createGain();
+ o.type=type||'triangle';o.frequency.setValueAtTime(f,t);
+ if(slideTo)o.frequency.exponentialRampToValueAtTime(Math.max(30,slideTo),t+dur);
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.015);
+ g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+ o.connect(g);g.connect(dest||sfxGain);o.start(t);o.stop(t+dur+.05);
+}
+function piano(f,t,vol,dur){
+ tone(f,t,dur||2.2,vol,'triangle',musicGain);
+ tone(f*2,t,(dur||2.2)*.6,vol*.32,'sine',musicGain);
+ tone(f*3,t,(dur||2.2)*.3,vol*.1,'sine',musicGain);
+}
+function playBar(){
+ if(!AC)return;const t=AC.currentTime+.06,ch=CHORDS[barIdx%4],mel=MELODY[barIdx%4];
+ piano(ch[0],t,.5,3.4);piano(ch[0]*2,t+1.6,.28,2);
+ const pat=[1,2,3,4,3,2,3,4];
+ pat.forEach((n,k)=>piano(ch[n]*(k>3?2:1),t+k*.4,.30,2.4));
+ piano(mel[0],t+.8,.34,2.6);piano(mel[1],t+2.4,.34,2.6);
+ barIdx++;setTimeout(playBar,3200);
+}
+function startMusic(){if(musicOn)return;musicOn=true;playBar()}
+let noiseBuf=null;
+function noise(t,dur,vol,fType,f0,f1){
+ if(!AC)return;
+ if(!noiseBuf){noiseBuf=AC.createBuffer(1,AC.sampleRate*2,AC.sampleRate);const d=noiseBuf.getChannelData(0);for(let k=0;k<d.length;k++)d[k]=Math.random()*2-1}
+ const src=AC.createBufferSource();src.buffer=noiseBuf;src.loop=true;
+ const fl=AC.createBiquadFilter();fl.type=fType;fl.Q.value=.8;
+ fl.frequency.setValueAtTime(f0,t);fl.frequency.exponentialRampToValueAtTime(Math.max(40,f1),t+dur);
+ const g=AC.createGain();g.gain.setValueAtTime(0,t);
+ g.gain.linearRampToValueAtTime(vol,t+dur*.25);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+ src.connect(fl);fl.connect(g);g.connect(sfxGain);src.start(t);src.stop(t+dur+.05);
+}
+function sparkle(t,base,n){for(let k=0;k<(n||5);k++)tone((base||1568)*Math.pow(1.335,k),t+k*.09,.7,.12,'sine')}
+function pop(t,f){tone(f||320,t,.16,.4,'sine',sfxGain,70)}
+function chirp(t){[0,.16,.34].forEach((d,k)=>tone(2400+k*300,t+d,.13,.14,'sine',sfxGain,3300+k*300))}
+function thump(t){tone(72,t,.28,.7,'sine',sfxGain,48);tone(72,t+.34,.24,.55,'sine',sfxGain,48)}
+function sfx(kind){
+ if(!AC)return;const t=AC.currentTime+.03;
+ if(kind==='envelope'){noise(t,.7,.16,'bandpass',900,2400);pop(t+.22,520);sparkle(t+1.15,1318,4)}
+ else if(kind==='bird'){chirp(t+.15);chirp(t+1.15);chirp(t+2.55)}
+ else if(kind==='wind'){noise(t,2.3,.20,'lowpass',350,1500);noise(t+.5,1.6,.08,'bandpass',1800,900)}
+ else if(kind==='gift'){pop(t+.35,260);sparkle(t+.5,1046,6);pop(t+1.15,420)}
+ else if(kind==='leaf'){noise(t,2.5,.12,'lowpass',300,800);[880,740,622].forEach((f,k)=>tone(f,t+.5+k*.55,1,.10,'sine'))}
+ else if(kind==='moon'){[523.25,659.25,783.99].forEach(f=>tone(f,t,2.4,.11,'sine'));tone(1568,t+.7,1.6,.10,'sine')}
+ else if(kind==='hearts'){pop(t+.25,380);thump(t+.55);sparkle(t+.8,1568,5)}
+ else if(kind==='balloon'){tone(500,t,1.9,.07,'sine',sfxGain,1150);noise(t,2.4,.05,'lowpass',500,900);sparkle(t+2.45,1318,4)}
+ else if(kind==='star'){sparkle(t+.15,1046,8);tone(2093,t+.95,1.4,.12,'sine')}
+ else if(kind==='ripple'){[0,.45,.9].forEach((d,k)=>tone(950-k*140,t+d,.5,.20,'sine',sfxGain,380));noise(t,2,.07,'lowpass',700,300)}
+ else if(kind==='letter'){noise(t,.9,.13,'bandpass',700,1800);sparkle(t+.7,1174,3)}
+ else if(kind==='cake'){[523.25,659.25,783.99,1046.5].forEach((f,k)=>tone(f,t+k*.16,1.3,.22,'triangle'));[0,.3,.6,.9].forEach(d=>pop(t+d,600+Math.random()*300));sparkle(t+.7,1568,6)}
+ else if(kind==='end'){[523.25,659.25,783.99,1046.5].forEach(f=>tone(f,t,3,.13,'sine'));thump(t+.4);thump(t+1.5)}
+ else if(kind==='intro'){sparkle(t,1318,5)}
+}
+document.getElementById('muteBtn').onclick=function(){
+ muted=!muted;this.textContent=muted?'🔇':'🔊';
+ if(AC&&master)master.gain.linearRampToValueAtTime(muted?0:1,AC.currentTime+.25);
+};
+
 function render(){
  const s=scenes[i];
  main.innerHTML=`<section class="scene on">${html(s)}<button class="btn" id="b">${btnText[s.type]}</button>
  <div class="dots">${scenes.map((_,j)=>`<div class="dot${j===i?' on':''}"></div>`).join('')}</div></section>`;
  if(s.type==='cake'||s.type==='end')confetti();
- document.getElementById('b').onclick=()=>{i=(i+1)%scenes.length;render();window.scrollTo(0,0)};
+ sfx(s.type==='photo'?s.anim:s.type);
+ document.getElementById('b').onclick=()=>{ensureAudio();i=(i+1)%scenes.length;render();window.scrollTo(0,0)};
  const n=scenes[i+1]; if(n&&n.img){const im=new Image();im.src=n.img}
 }
 render();
